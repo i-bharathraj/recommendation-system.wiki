@@ -118,7 +118,7 @@ _**"Which I can only do after pretraining"**_
 def recommend_paint_color(image_path):
     features = extract_features(image_path)
     predicted_color = model.predict(features)
-    # Optionally, use LLaMA for refinement
+    # Optionally, using LLaMA 3 for refinement because I love the llama logo LOL!
     return predicted_color
 
 image_path = "path_to_new_room_image.jpg"
