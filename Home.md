@@ -28,3 +28,15 @@ preprocess = transforms.Compose([
 ```
 
 
+
+
+1.3 Label Data Color Extraction Tool: Using colorgram to extract predominant colours from images.
+Manual Labelling: If automated tools are not available, label images manually.
+
+```python
+import colorgram
+
+def extract_dominant_color(image_path):
+    colors = colorgram.extract(image_path, 1)
+    return colors[0].rgb
+```
