@@ -104,3 +104,25 @@ _**"STILL WORKING NEED SOME TIME. DON'T PRESS ME. I HAVE A SMALL BRAIN! LOL" **_
 
 Step 5: Building the Recommendation System
 
+5.1 Introduction
+
+Feature Extraction: Use the pretrained CNN model to extract features from new images.
+
+Color Prediction: Use the trained model to predict the best paint color.
+LLaMA Refinement: Use LLaMA 3 to refine or provide descriptive color recommendations.
+
+_**"Which I can only do after pretraining"**_
+
+```python
+
+def recommend_paint_color(image_path):
+    features = extract_features(image_path)
+    predicted_color = model.predict(features)
+    # Optionally, use LLaMA for refinement
+    return predicted_color
+
+image_path = "path_to_new_room_image.jpg"
+recommended_color = recommend_paint_color(image_path)
+print(f"Recommended paint color: {recommended_color}")
+
+```
