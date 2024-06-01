@@ -126,3 +126,12 @@ recommended_color = recommend_paint_color(image_path)
 print(f"Recommended paint color: {recommended_color}")
 
 ```
+
+
+Step 6: Create the user interface.
+
+6.1 Web App Framework: 
+
+Use Django for the backend, and React for the frontend.
+
+"RUTVI HAS TO DECIDE"
