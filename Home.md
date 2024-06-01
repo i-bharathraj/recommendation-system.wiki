@@ -13,7 +13,7 @@ Resizing: Ensure that all images are resized to a consistent dimension, for exam
 Normalisation: To improve model training, normalise the pixel values of the images.
 Data Augmentation: Use techniques such as rotation, flipping, and scaling to increase the variety in your dataset.
 
-'''python
+```python
 
 from torchvision import transforms
 
@@ -24,6 +24,7 @@ preprocess = transforms.Compose([
     transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),
 ])
 
-'''
+
+```
 
 
