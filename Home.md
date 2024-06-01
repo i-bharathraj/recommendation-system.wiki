@@ -40,3 +40,26 @@ def extract_dominant_color(image_path):
     colors = colorgram.extract(image_path, 1)
     return colors[0].rgb
 ```
+
+
+Step 2: Extracting the Feature.
+2.1 Using a Pretrained CNN Model Choose ResNet50 for feature extraction as it has proven performance in image tasks.
+Load Pretrained Model: Import a model that has been pretrained from a library such as PyTorch.
+
+```python
+
+import torch
+from torchvision.models import resnet50
+
+model = resnet50(pretrained=True)
+model.eval()
+
+def extract_features(image_path):
+    image = Image.open(image_path)
+    image = preprocess(image).unsqueeze(0)
+    with torch.no_grad():
+        features = model(image)
+    return features.numpy()
+
+```
+
