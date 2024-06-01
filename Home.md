@@ -98,5 +98,9 @@ print(f"Validation Accuracy: {accuracy}")
 
 ```
 
+Step 4: Fine-Tuning LLaMA3
 
+_**"STILL WORKING NEED SOME TIME. DON'T PRESS ME. I HAVE A SMALL BRAIN! LOL" **_
+
+Step 5: Building the Recommendation System
 
