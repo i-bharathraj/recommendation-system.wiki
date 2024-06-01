@@ -135,3 +135,15 @@ Step 6: Create the user interface.
 Use Django for the backend, and React for the frontend.
 
 "RUTVI HAS TO DECIDE"
+
+Step 7: Test and Validation
+
+7.1 Evaluation
+
+New Images: Put the system to the test with new, previously unseen images.
+Metrics: Use accuracy, precision, and recall to evaluate performance.
+
+7.2 Users' Feedback
+
+Collect Feedback: Collect feedback from users to better understand their satisfaction and areas for improvement.
+Iterate
